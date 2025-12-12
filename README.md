@@ -1,95 +1,176 @@
-This is a sample theme for Obsidian ([https://obsidian.md](https://obsidian.md/)).
+![Forbidden Lands Theme](./images/screenshot-light.jpg)
 
-## First Time publishing a theme?
+An [Obsidian](https://obsidian.md) theme for desktop, mobile, and tablet for the award-winning tabletop role playing game, [Forbidden Lands](https://freeleaguepublishing.com/games/forbidden-lands/), published by [Free League](https://freeleaguepublishing.com/).
 
-### Quick start
+## About
 
-<img width="244" alt="Pasted image 20220822135601" src="https://user-images.githubusercontent.com/693981/186000386-4f4da987-fcaf-4aa5-aed4-e34b5901255d.png">
+- [Screenshots](#screenshots)
+- [Installation](#installation)
+- [Callouts](#callouts)
+- [Contributing](#contributing)
+- [Notice](#notice)
 
-First, choose **Use this template**. That will create a copy of this repository (repo) under your Github profile. Then, you will want to _clone_ your new repository to your computer.
+## Screenshots
 
-Once you have the repo locally on your computer, there are a couple of placeholder fields you will need to fill in.
+**Light** and **Dark** styles.
 
-1. Inside the `manifest.json` file, change the "name" field to whatever you want the name of your theme to be. For example:
+![Light style](./images/screenshot-light.jpg)
 
-  ```json
-  {
-    "name": "Moonstone",
-    "version": "0.0.0",
-    "minAppVersion": "1.0.0"
-  }
-  ```
+![Dark style](./images/screenshot-dark.jpg)
 
-2. Also inside the manifest.json file, you can include your name under next to the "author" field.
+**FBL-themed callouts** using Free League Workshop assets with **helper attributes** to provide additional layout options.
 
-After you have those fields configured, all that's left to do is add your styles! All of your CSS needs to be inside the file `theme.css` which is located at root of your repository.
+![Parchment-styled callout](./images/parchment.jpg)
 
-## Adding your theme to the Theme Gallery
+![Shield-styled callout](./images/shield.jpg)
 
-### Add a screenshot thumbnail
+![Skull-styled callout](./images/skull.jpg)
 
-Inside the repository, include a screenshot thumbnail of your theme. You can name the file anything, for example `screenshot.png`. This image will be used for the small preview in the theme list.
+**Free League Workshop** helper class for the official workshop image.
 
-Your screenshot file should be `16:9` aspect ratio.
-The recommended size is 512x288.
+![Example of Free League Workshop logo](./images/fbl-workshop.jpg)
 
-### Submit your theme for review
+## Installation
 
-To have your theme included in the Theme Gallery, you will need to submit a Pull Request to [`obsidianmd/obsidian-releases`](https://github.com/obsidianmd/obsidian-releases#community-theme).
+- Open Obsidian Settings
+- Go to `Appearance` and click `Manage`
+- Under community themes search for "Forbidden Lands" or "FBL" and click `Use`
 
-## Releasing Versions _(Optional)_
+Have a question? Join the Github [Discussions](https://github.com/wmudge/forbidden-lands-theme/discussions).
 
-If your theme is getting more and more complex, you might want to start thinking about how your theme will stay compatible with different versions of Obsidian. Introduced in v0.16 of Obsidian, themes support [Github Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository). This means that you can specify which versions of your theme are compatible with which versions of Obsidian.
+## Callouts
 
-### Steps for releasing the initial version of your theme (1.0.0)
+Adjust the styling of callouts with easy CSS attributes.
 
-1. From your theme's repository, click on "Releases".
-   
-<img width="235" alt="Pasted image 20220822145001" src="https://user-images.githubusercontent.com/693981/186000441-287a1a97-65f6-4b5f-ba66-810ceae91cd3.png">
+| Attribute | Description |
+| --- | --- |
+| `fbl` | Add parchment borders to callout |
+| `fbl-skull` | Add a skull header to callout |
+| `fbl-shield` | Add a shield, axe, and club header to callout |
 
-2. On the Releases page, there should be a button to **Draft a new Release**. Press it.
+```markdown
+> [!fbl] Parchment
+> Callouts can be flushed left or right 
+> or simply inline. 
+```
 
-<img width="202" alt="Pasted image 20220822145048" src="https://user-images.githubusercontent.com/693981/186000664-6c63ae14-f685-4d39-bfe6-324f95cd9669.png">
+![fbl](./images/fbl.jpg)
 
-3. Fill out the Release information form.
-	- **Choose a Tag**: Type in the name of the version number here. At the bottom of the dropdown should be a button to create a new tag with your latest theme changes. Choose this option.
-		<img width="340" alt="Pasted image 20220822145648" src="https://user-images.githubusercontent.com/693981/186000848-bd1c2619-ea09-4e70-a886-40769cda6921.png">
-	- **Release Title**: This can be the version number.
-	- **Description** _Optional_: Anything that changed
-	- **Files:** The most important part of this form is uploading the files. You can do this by dragging 'n dropping the `manifest.json` file and the `theme.css` file your for theme inside the file upload field.
+```markdown
+> [!fbl] Skull
+> Callouts can be flushed left or right 
+> or simply inline. 
+```
 
-<img width="946" alt="Pasted image 20220822145356" src="https://user-images.githubusercontent.com/693981/186000772-e689ecea-c3b7-4e9d-9204-7ad62c0123aa.png">
+![fbl-skull](./images/fbl-skull.jpg)
 
-4. Click "Publish Release."
-5. Make sure that `versions.json` is set up correctly. This file is a map.
-  ```json
-  {
-    "1.0.0": "0.16.0"
-  }
-  ```
-  
-  This means that version 1.0.0 of your theme is compatible with version 0.16.0 of Obsidian. For the initial release of your theme, you shouldn't need to make any changes to this file.
- 
-### Steps for releasing new versions
+```markdown
+> [!fbl-shield] Lorem ipsum dolor
+> Praesent laoreet tincidunt sem eget condimentum. Nullam vitae justo in mauris eleifend tempor sed in mauris. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna.
+```
 
-Releasing a new version of your theme is the same as releasing the initial version.
+![fbl-shield](./images/fbl-shield.jpg)
 
-1. From your theme's repository, click on "Releases."
-2. On the Releases page, there should be a button to **Draft a new Release**. Press it.
-3. Fill out the Release information form.
-	- **Choose a Tag**: Type in the name of the version number here. At the bottom of the dropdown should be a button to create a new tag with your latest theme changes. Choose this option.
-		<img width="333" alt="Pasted image 20220822145812" src="https://user-images.githubusercontent.com/693981/186000912-f494def9-0f67-4662-92bf-bd278082455f.png">
-	- **Release Title**: This can be the version number.
-	- **Description** _Optional_: Anything that changed
-	- **Files:** The most important part of this form is uploading the files. You can do this by dragging 'n dropping the `manifest.json` file and the `theme.css` file your for theme inside the file upload field.
+---
 
-4. Click "Publish Release."
-5. Update the `versions.json` file in your repository. For the initial release of your theme, you probably didn't need to make any changes to the `versions.json` file. When you release subsequent versions of your theme; however, it's best practice to include the new version as entry in the versions.json file. So this might look like:
-  ```json
-  {  
-		"1.0.0": "0.16.0",
-		"1.0.1": "0.16.0"
-  }
-  ```
+Adjust the layout of callouts with CSS attributes as well.
 
-  What's important to note here is: the new version is included as the "key" and the "value" is the minimum version of Obsidian that your theme compatible with. So if the new version of your theme is only compatible with an Insider version of Obsidian, it's important to set this value accordingly. This will prevent users on older versions of Obsidian from updating to the newer version of your theme.
+| Attribute | Description |
+| --- | --- |
+| `left` | Float callout to left |
+| `right` | Float callout to right |
+| `small` | Set 1/3 width to callout |
+| `big` | Set 2/3 width to callout |
+| `full` | Set full width to callout |
+
+```markdown
+> [!fbl | left] Left
+> Callouts can be flushed left or right 
+> or simply inline. 
+```
+
+![fbl | left](./images/fbl-left.jpg)
+
+```markdown
+> [!fbl | right] Right
+> Callouts can be flushed left or right 
+> or simply inline. 
+```
+
+![fbl | right](./images/fbl-right.jpg)
+
+```markdown
+> [!fbl | small] Small
+> Praesent laoreet tincidunt sem eget condimentum. Nullam vitae justo in mauris eleifend tempor sed in mauris. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna.  
+```
+
+![fbl | small](./images/fbl-small.jpg)
+
+```markdown
+> [!fbl | big] Big
+> Praesent laoreet tincidunt sem eget condimentum. Nullam vitae justo in mauris eleifend tempor sed in mauris. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna.  
+```
+
+![fbl | big](./images/fbl-big.jpg)
+
+```markdown
+> [!fbl | full] Full
+> Praesent laoreet tincidunt sem eget condimentum. Nullam vitae justo in mauris eleifend tempor sed in mauris. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna.  
+```
+
+![fbl | full](./images/fbl-full.jpg)
+
+If you don't use `small`, `big`, or `full` with one of the layout attributes, i.e. `left`, `right`, then the callout will size to fit the contents. You can use line breaks to control the width.
+
+![fbl | right](./images/fbl-variable.jpg)
+
+```markdown
+> [!fbl | right] Lorem ipsum dolor
+> Praesent laoreet tincidunt sem eget condimentum.
+> Nullam vitae justo in mauris eleifend tempor sed
+> in mauris. Vestibulum ante ipsum primis in faucibus
+> orci luctus et ultrices posuere cubilia curae; Etiam
+> risus ligula, viverra ac ullamcorper vitae, maximus
+> nec magna.
+```
+
+---
+
+Add the [Free League Workshop](https://help.drivethrurpg.com/hc/en-us/articles/12723258160919-Free-League-Free-League-Workshop) community content image with CSS classes.
+
+| Class | Description |
+| --- | --- |
+| `fbl-workshop` | Place the Workshop image |
+
+![fbl-workshop](./images/fbl-workshop.jpg)
+
+```markdown
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent laoreet tincidunt sem eget condimentum. Nullam vitae justo in mauris eleifend tempor sed in mauris. 
+
+<div class="fbl-workshop" style="float:right" />
+
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna. Vestibulum nulla nulla, maximus sit amet felis ac, iaculis vulputate elit. Vestibulum aliquet nisi ut placerat consequat. Donec at nisl in lacus hendrerit accumsan. Maecenas semper leo in dolor blandit, at ultricies mauris viverra.
+```
+
+## Contributing
+
+If you would want to enrich the theme or have found a bug and can provide a fix, just open a pull request. Have a question? A comment? A cool screenshot of your latest adventure site vault? Join the Github [Discussions](https://github.com/wmudge/forbidden-lands-theme/discussions)!
+
+## Notice
+
+This product was created under license. Forbidden Lands and its logo, are trademarks of Fria Ligan AB.
+
+This work contains material that is copyright Fria Ligan AB and/or other authors. Such material is used with permission under the Community Content Agreement for Free League Workshop.
+
+All other original material in this work is copyright 2025 by Webster Mudge and published under the Community Content Agreement for Free League Workshop.
+
+**IM Fell English**
+
+Copyright (c) 2010, Igino Marini (mail@iginomarini.com)
+This Font Software is licensed under the SIL Open Font License, Version 1.1 . This license is copied below, and is also available with a FAQ at: https://openfontlicense.org
+
+All images are sourced from the MS Word Templates provided through the [Free League Workshop](https://help.drivethrurpg.com/hc/en-us/articles/12723258160919-Free-League-Free-League-Workshop) program.
+
+<p align="center">
+  <a href="https://help.drivethrurpg.com/hc/en-us/articles/12723258160919-Free-League-Free-League-Workshop"><img alt="Free League Workshop" width="300" src="./images/free-league-workshop.webp"></a>
+</p>
