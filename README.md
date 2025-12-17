@@ -152,6 +152,46 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent laoreet tincid
 Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna. Vestibulum nulla nulla, maximus sit amet felis ac, iaculis vulputate elit. Vestibulum aliquet nisi ut placerat consequat. Donec at nisl in lacus hendrerit accumsan. Maecenas semper leo in dolor blandit, at ultricies mauris viverra.
 ```
 
+## Building
+
+The theme uses a build process to compile WEBP images into base64 data URIs for the final `theme.css` file.
+
+**Project Structure:**
+- `src/theme.css` - Main theme CSS with styles and logic
+- `src/theme-variables.css` - CSS variables with image references
+- `src/content/*.webp` - Source WEBP images
+- `theme.css` - Built output file with embedded base64 images
+
+**Build Process:**
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Build the theme:
+   ```bash
+   npm run build
+   ```
+
+The build process uses Webpack to:
+- Process the `@import` statement in `src/theme.css`
+- Convert all WEBP images in `src/content/` to base64 data URIs
+- Generate the final `theme.css` with all images embedded
+
+**CSS Design:**
+
+The theme uses CSS custom properties (variables) for all images, allowing easy theme switching between light and dark modes. Images are referenced in `src/theme-variables.css` as file paths during development, then compiled to data URIs in the build output.
+
+Example:
+```css
+/* In src/theme-variables.css */
+--fbl-title-light: url('./content/fbl-title-light.webp');
+
+/* After build in theme.css */
+--fbl-title-light: url(data:image/webp;base64,...);
+```
+
 ## Contributing
 
 If you would want to enrich the theme or have found a bug and can provide a fix, just open a pull request. Have a question? A comment? A cool screenshot of your latest adventure site vault? Join the Github [Discussions](https://github.com/wmudge/forbidden-lands-theme/discussions)!
