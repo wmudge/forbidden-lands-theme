@@ -1,0 +1,32 @@
+/* Image variables - WEBP images will be converted to data URIs during build */
+
+:root {
+  --fbl-title-light: url('./content/fbl-title-light.webp');
+  --fbl-title-dark: url('./content/fbl-title-dark.webp');
+  --fbl-shield-light: url('./content/fbl-shield-light.webp');
+  --fbl-shield-dark: url('./content/fbl-shield-dark.webp');
+  --fbl-horizontal-line-light: url('./content/fbl-horizontal-line-light.webp');
+  --fbl-horizontal-line-dark: url('./content/fbl-horizontal-line-dark.webp');
+  --fbl-skull-light: url('./content/fbl-skull-light.webp');
+  --fbl-skull-dark: url('./content/fbl-skull-dark.webp');
+  --fbl-border-top-left-light: url('./content/fbl-border-top-left-light.webp');
+  --fbl-border-top-left-dark: url('./content/fbl-border-top-left-dark.webp');
+  --fbl-border-top-right-light: url('./content/fbl-border-top-right-light.webp');
+  --fbl-border-top-right-dark: url('./content/fbl-border-top-right-dark.webp');
+  --fbl-border-bottom-left-light: url('./content/fbl-border-bottom-left-light.webp');
+  --fbl-border-bottom-left-dark: url('./content/fbl-border-bottom-left-dark.webp');
+  --fbl-border-bottom-right-light: url('./content/fbl-border-bottom-right-light.webp');
+  --fbl-border-bottom-right-dark: url('./content/fbl-border-bottom-right-dark.webp');
+  --fbl-border-top-center-light: url('./content/fbl-border-top-center-light.webp');
+  --fbl-border-top-center-dark: url('./content/fbl-border-top-center-dark.webp');
+  --fbl-border-bottom-center-light: url('./content/fbl-border-bottom-center-light.webp');
+  --fbl-border-bottom-center-dark: url('./content/fbl-border-bottom-center-dark.webp');
+  --fbl-border-left-center-light: url('./content/fbl-border-left-center-light.webp');
+  --fbl-border-left-center-dark: url('./content/fbl-border-left-center-dark.webp');
+  --fbl-border-right-center-light: url('./content/fbl-border-right-center-light.webp');
+  --fbl-border-right-center-dark: url('./content/fbl-border-right-center-dark.webp');
+  --fbl-workshop-light: url('./content/fbl-workshop-light.webp');
+  --fbl-workshop-dark: url('./content/fbl-workshop-dark.webp');
+  --fbl-splash-light: url('./content/fbl-splash-light.webp');
+  --fbl-splash-dark: url('./content/fbl-splash-dark.webp');
+}

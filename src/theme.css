@@ -1,0 +1,309 @@
+/* Theme CSS for Forbidden Lands Light and Dark Themes */
+@import "./theme-variables.css";
+
+.el-hr hr {
+	background-color: transparent;
+	background-repeat: no-repeat;
+	background-position: center;
+	border: none;
+	height: 2em;
+	background-size: 150px auto;
+	background-image: var(--fbl-horizontal-line);
+}
+
+.markdown-rendered .el-hr hr {
+	border-top: 0;
+	border-color: transparent;
+}
+
+.markdown-rendered table,
+.markdown-preview-view table {
+  width: 100%;
+  table-layout: fixed; /* This helps the table respect the width property */
+}
+
+.markdown-preview-view h1,
+.markdown-preview-view h2 {
+  color: var(--text-accent);
+}
+
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  color: var(--text-normal);
+}
+
+.callout[data-callout-metadata ~= "left"] {
+	float: left;
+	clear: left;
+}
+
+.callout[data-callout-metadata ~= "right"] {
+	float: right;
+	clear: right;
+}
+
+.callout[data-callout-metadata ~= "small"] {
+	width: 33%;
+}
+
+.callout[data-callout-metadata ~= "big"] {
+	width: 66%;
+}
+
+.callout[data-callout-metadata ~= "full"] {
+	width: 100%;
+}
+
+.callout[data-callout="fbl"] {
+	--callout-padding: var(--size-4-6);
+
+	background-color: var(--callout-color);
+	margin: var(--infobox-margin);
+	overflow: hidden;
+	object-fit: cover;
+	background-size: 50px 50px, 50px 50px, 50px 50px, 50px 50px, var(--file-line-width) 50px, var(--file-line-width) 50px, 50px auto, 50px auto;
+	background-position:  top left, top right, bottom left, bottom right, top center, bottom center, left center, right center;
+	background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat-y, repeat-y;
+	background-image: 
+		var(--fbl-border-top-left),
+		var(--fbl-border-top-right),
+		var(--fbl-border-bottom-left), 
+		var(--fbl-border-bottom-right),
+		var(--fbl-border-top-center),
+		var(--fbl-border-bottom-center),
+		var(--fbl-border-left-center),
+		var(--fbl-border-right-center);
+}
+
+.callout[data-callout="fbl"] .callout-icon {
+	display: none;
+}
+
+.callout[data-callout="fbl"] .callout-title {
+	justify-content: center;
+	text-transform: uppercase;
+}
+
+.callout[data-callout="fbl-shield"] {
+	--border-scale: 0.4;
+
+	background-color: var(--callout-color);
+	margin: var(--infobox-margin);
+	max-width: 400px;
+	width: 100%;
+	border-style: solid;
+	border-width: 
+		calc(194px * var(--border-scale))  /* Top */
+		calc(125px * var(--border-scale))  /* Right */
+		calc(125px * var(--border-scale))  /* Bottom */
+		calc(125px * var(--border-scale)); /* Left */
+	border-image-source: var(--fbl-shield);
+	border-image-slice: 194 125 125 125 fill; /* Top Right Bottom Left */
+	border-image-width: 
+		calc(194px * var(--border-scale))  /* Top */
+		calc(125px * var(--border-scale))  /* Right */
+		calc(125px * var(--border-scale))  /* Bottom */
+		calc(125px * var(--border-scale)); /* Left */
+	border-image-repeat: stretch repeat stretch repeat; /* Top Right Bottom Left */
+	padding: var(--callout-padding);
+}
+
+.callout[data-callout="fbl-shield"] .callout-icon {
+	display: none;
+}
+
+.callout[data-callout="fbl-shield"] .callout-title {
+	justify-content: center;
+	text-transform: uppercase;
+}
+
+.callout[data-callout="fbl-skull"] {
+	--bg-width-px: 385;
+	--bg-height-px: 185;
+	--bg-aspect-ratio: calc(var(--bg-height-px) / var(--bg-width-px));
+	--bg-size-percent: 95%;
+	--bg-height-lh: 10lh;
+
+	background-color: var(--callout-color);
+	margin: var(--infobox-margin);
+	overflow: visible;
+	position: relative;
+	width: min(var(--bg-size-percent), var(--bg-width-px) * 1px);
+	background-size: auto min(var(--bg-height-lh), var(--bg-height-px) * 1px);
+	background-position-x: center;
+	background-position-y: var(--size-4-1);
+	background-repeat: no-repeat;
+	background-image: var(--fbl-skull);
+	padding-top: calc(min(var(--bg-height-lh), var(--bg-height-px) * 1px) + var(--size-4-1));
+}
+
+.callout[data-callout="fbl-skull"] .callout-icon {
+	display: none;
+}
+
+.callout[data-callout="fbl-skull"] .callout-title {
+	justify-content: center;
+	text-transform: uppercase;
+	position: absolute;
+	top: calc(var(--size-4-1) + min(var(--bg-height-lh), var(--bg-height-px) * 1px) * 0.72);
+	left: 50%;
+	transform: translateX(-50%);
+	width: min(var(--bg-size-percent), var(--bg-width-px) * 1px);
+	text-align: center;
+	z-index: 1;
+}
+
+:is(.cm-fold-indicator:hover,*) ~ .cm-formatting.cm-formatting-list .list-bullet::after,
+.list-bullet::after {
+	content: '\2725';  /* Four Club-Spoked Asterisk */
+	width: unset; height: unset;
+	background-color: unset;
+	box-shadow: none;
+}
+
+.is-collapsed ~ .cm-formatting-list .list-bullet::after,
+li.is-collapsed .list-bullet::after {
+	color: var(--list-marker-color-collapsed);
+	box-shadow: none;
+	background-color: transparent;
+}
+
+blockquote * {
+	margin-left: 1em;
+	margin-right: 1em;
+	font-weight: bold;
+}
+
+.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+	display: none;
+}
+
+svg * {
+	stroke-linecap: square;
+	stroke-linejoin: miter;
+	rx: 0;
+	ry: 0;
+}
+
+.menu {
+	padding: var(--size-2-1);
+}
+
+.menu-item {
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.menu-separator {
+	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
+
+.theme-dark {
+  --background-primary: #0d0b09;
+  --background-secondary: #1a1612;
+  --text-normal: #f2ebd9;
+  --text-muted: #d4c4a8;
+  --text-faint: #9a8b75;
+  --text-accent: #e8c57a;
+  --text-accent-hover: #f5d99b;
+  --callout-default: #1e140a;
+  --interactive-accent: #c9a961;
+  --interactive-accent-hover: #e8c57a;
+  --background-modifier-border: #2d2419;
+  --background-modifier-border-hover: #3d3428;
+  --background-modifier-border-focus: #c9a961;
+  --background-modifier-hover: #3d3428;
+  --background-modifier-active: #2d2419;
+  --background-modifier-selected: #231c14;
+  --menu-background: var(--background-primary);
+  --fbl-title: var(--fbl-title-dark);
+  --fbl-shield: var(--fbl-shield-dark);
+  --fbl-horizontal-line: var(--fbl-horizontal-line-dark);
+  --fbl-skull: var(--fbl-skull-dark);
+  --fbl-border-top-left: var(--fbl-border-top-left-dark);
+  --fbl-border-top-center: var(--fbl-border-top-center-dark);
+  --fbl-border-top-right: var(--fbl-border-top-right-dark);
+  --fbl-border-bottom-left: var(--fbl-border-bottom-left-dark);
+  --fbl-border-bottom-center: var(--fbl-border-bottom-center-dark);
+  --fbl-border-bottom-right: var(--fbl-border-bottom-right-dark);
+  --fbl-border-left-center: var(--fbl-border-left-center-dark);
+  --fbl-border-right-center: var(--fbl-border-right-center-dark);
+  --fbl-workshop: var(--fbl-workshop-dark);
+  --fbl-splash: var(--fbl-splash-dark);
+}
+
+.theme-light {
+  --background-primary: #F2EBD9;
+  --background-secondary:  #E8DCC5;
+  --text-normal: #2A1F15;
+  --text-muted: #5C4F3E;
+  --text-faint: #8b7e6e;
+  --text-accent: #a68b4a;
+  --text-accent-hover: #8a7338;
+  --callout-default: #E8DCC5;
+  --interactive-accent: #c9a961;
+  --interactive-accent-hover: #a68b4a;
+  --background-modifier-border: #d4c4a8;
+  --background-modifier-border-hover: #c4b49a;
+  --background-modifier-border-focus: #a68b4a;
+  --background-modifier-hover: #e8dcc5;
+  --background-modifier-active: #d4c4a8;
+  --background-modifier-selected: #e0d4bf;
+  --fbl-title: var(--fbl-title-light);
+  --fbl-shield: var(--fbl-shield-light);
+  --fbl-horizontal-line: var(--fbl-horizontal-line-light);
+  --fbl-skull: var(--fbl-skull-light);
+  --fbl-border-top-left: var(--fbl-border-top-left-light);
+  --fbl-border-top-center: var(--fbl-border-top-center-light);
+  --fbl-border-top-right: var(--fbl-border-top-right-light);
+  --fbl-border-bottom-left: var(--fbl-border-bottom-left-light);
+  --fbl-border-bottom-center: var(--fbl-border-bottom-center-light);
+  --fbl-border-bottom-right: var(--fbl-border-bottom-right-light);
+  --fbl-border-left-center: var(--fbl-border-left-center-light);
+  --fbl-border-right-center: var(--fbl-border-right-center-light);
+  --fbl-workshop: var(--fbl-workshop-light);
+  --fbl-splash: var(--fbl-splash-light);
+}
+
+.inline-title:not([data-level]) {
+	background-image: var(--fbl-title);
+	background-size: 100% auto;
+	background-position: center top;
+	background-repeat: no-repeat;
+	padding-top: 15%;
+	text-align: center;
+	color: var(--text-accent);
+}
+
+.fbl-workshop {
+	display: block;
+	width: 300px;
+	height: 150px;
+	margin: 0 auto;
+	background-image: var(--fbl-workshop);
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+body {
+	--radius-s: 0px;
+	--radius-m: 0px;
+	--radius-l: 0px;
+	--input-radius: 0px;
+	--tab-radius-active: 0px;
+	--checkbox-radius: 0px;
+	--toggle-radius: 0px;
+	--toggle-thumb-radius: 0px;
+	--slider-thumb-radius: 0px;
+	--h1-variant: small-caps;
+	--h2-variant: small-caps;
+	--blockquote-border-thickness: none;
+	--blockquote-font-style: italic;
+	--infobox-margin: 0px 10px;
+
+	--font-text-theme: "IM Fell English";
+	/* --font-letter-spacing: 0.01em; */
+
+}
