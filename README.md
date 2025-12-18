@@ -1,4 +1,4 @@
-![Forbidden Lands Theme](./images/screenshot-light.jpg)
+![Forbidden Lands Theme](./images/screenshot.jpg)
 
 An [Obsidian](https://obsidian.md) theme for desktop, mobile, and tablet for the award-winning tabletop role playing game, [Forbidden Lands](https://freeleaguepublishing.com/games/forbidden-lands/), published by [Free League](https://freeleaguepublishing.com/).
 
