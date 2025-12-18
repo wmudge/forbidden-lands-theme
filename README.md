@@ -1,4 +1,4 @@
-![Forbidden Lands Theme](./images/screenshot.jpg)
+![Forbidden Lands Theme](./images/screenshot.webp)
 
 An [Obsidian](https://obsidian.md) theme for desktop, mobile, and tablet for the award-winning tabletop role playing game, [Forbidden Lands](https://freeleaguepublishing.com/games/forbidden-lands/), published by [Free League](https://freeleaguepublishing.com/).
 
@@ -14,21 +14,15 @@ An [Obsidian](https://obsidian.md) theme for desktop, mobile, and tablet for the
 
 **Light** and **Dark** styles.
 
-![Light style](./images/screenshot-light.jpg)
-
-![Dark style](./images/screenshot-dark.jpg)
+![Styles](./images/light-dark.webp)
 
 **FBL-themed callouts** using Free League Workshop assets with **helper attributes** to provide additional layout options.
 
-![Parchment-styled callout](./images/parchment.jpg)
-
-![Shield-styled callout](./images/shield.jpg)
-
-![Skull-styled callout](./images/skull.jpg)
+![Callout examples](./images/callouts.webp)
 
 **Free League Workshop** helper class for the official workshop image.
 
-![Example of Free League Workshop logo](./images/fbl-workshop.jpg)
+![Free League Workshop logo example](./images/community-content.webp)
 
 ## Installation
 
@@ -48,28 +42,44 @@ Adjust the styling of callouts with easy CSS attributes.
 | `fbl-skull` | Add a skull header to callout |
 | `fbl-shield` | Add a shield, axe, and club header to callout |
 
-```markdown
-> [!fbl] Parchment
-> Callouts can be flushed left or right 
-> or simply inline. 
-```
-
-![fbl](./images/fbl.jpg)
+<img src="./images/fbl.jpg" width="48%" style="float: right;" />
 
 ```markdown
-> [!fbl] Skull
-> Callouts can be flushed left or right 
-> or simply inline. 
+> [!fbl] Lorem ipsum dolor
+> Praesent laoreet tincidunt sem eget condimentum. Nullam
+> vitae justo in mauris eleifend tempor sed in mauris. Vestibulum
+> ante ipsum primis in faucibus orci luctus et ultrices posuere
+> cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae,
+> maximus nec magna.
+> Praesent malesuada consequat suscipit. Phasellus id auctor elit.
+> Morbi consectetur euismod scelerisque. Nunc fringilla non
+> lacus sed lacinia. Donec quis velit vel enim imperdiet pulvinar
+> eget quis neque. Donec non gravida risus. Fusce ultricies, nibh
+> eget luctus dapibus, ex metus dictum risus, eget lobortis nulla
+> ipsum ac tortor.
 ```
 
-![fbl-skull](./images/fbl-skull.jpg)
+<br clear="both" />
+
+<img src="./images/fbl-skull.jpg" width="48%" style="float: right;" />
+
+```markdown
+> [!fbl-skull] Lorem ipsum dolor
+> Praesent laoreet tincidunt sem eget condimentum. Nullam vitae justo in mauris eleifend tempor sed in mauris. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna.
+> Praesent malesuada consequat suscipit. Phasellus id auctor elit. Morbi consectetur euismod scelerisque. Nunc fringilla non lacus sed lacinia. Donec quis velit vel enim imperdiet pulvinar eget quis neque. Donec non gravida risus. Fusce ultricies, nibh eget luctus dapibus, ex metus dictum risus, eget lobortis nulla ipsum ac tortor.
+```
+
+<br clear="both" />
+
+<img src="./images/fbl-shield.jpg" width="48%" style="float: right;" />
 
 ```markdown
 > [!fbl-shield] Lorem ipsum dolor
 > Praesent laoreet tincidunt sem eget condimentum. Nullam vitae justo in mauris eleifend tempor sed in mauris. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam risus ligula, viverra ac ullamcorper vitae, maximus nec magna.
+> Praesent malesuada consequat suscipit. Phasellus id auctor elit. Morbi consectetur euismod scelerisque. Nunc fringilla non lacus sed lacinia. Donec quis velit vel enim imperdiet pulvinar eget quis neque. Donec non gravida risus. Fusce ultricies, nibh eget luctus dapibus, ex metus dictum risus, eget lobortis nulla ipsum ac tortor.
 ```
 
-![fbl-shield](./images/fbl-shield.jpg)
+<br clear="both" />
 
 ---
 
